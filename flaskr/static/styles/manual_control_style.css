@@ -1,0 +1,120 @@
+.manual-controls {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 5px;
+    align-items: center;
+}
+
+.axis-control {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 10px 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .25);
+}
+
+.axis-label {
+    font-weight: 600;
+    font-size: 12px;
+    margin-bottom: 6px;
+    opacity: 0.85;
+}
+
+.axis-btn {
+    background: rgb(25, 146, 226);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 6px 12px;
+    margin: 4px 0;
+    cursor: pointer;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .25);
+    transition: background 0.15s ease;
+}
+
+.axis-btn:hover {
+    background: rgb(45, 166, 246);
+}
+
+.axis-btn:active {
+    background: rgb(65, 186, 255);
+}
+
+.clipboard-control {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .25);
+}
+
+.clipboard-fields {
+    display: flex;
+    gap: 16px;
+}
+
+.clipboard-unit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+.clipboard-label {
+    font-weight: 600;
+    font-size: 12px;
+    margin-bottom: 6px;
+    opacity: 0.85;
+}
+
+.clipboard-values {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 6px;
+}
+
+.clipboard-input {
+    width: 45px;
+    text-align: center;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+    font-weight: 600;
+    padding: 4px;
+    pointer-events: none;
+    user-select: none;  
+}
+
+.clipboard-input[readonly] {
+    cursor: default;
+    opacity: 0.8;
+}
+
+.clipboard-buttons {
+    display: flex;
+    gap: 4px;
+}
+
+.copy-btn {
+    background: rgb(46, 184, 113);
+}
+
+.copy-btn:hover {
+    background: rgb(66, 204, 133);
+}
+
+.set-btn {
+    background: rgb(255, 174, 45);
+}
+
+.set-btn:hover {
+    background: rgb(255, 194, 65);
+}

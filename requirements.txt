@@ -1,0 +1,11 @@
+###### Requirements ######
+flask
+flask_socketio
+RPi.GPIO
+GPIO
+numpy
+godirect
+scipy
+markdown
+gunicorn 
+eventlet
