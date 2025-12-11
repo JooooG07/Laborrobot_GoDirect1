@@ -1,11 +1,11 @@
-# Laborobot
+Laborrobot_GoDirect1
 Control of an old 3D printer, as a lab robot, via the web
 
 [![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)](https://www.python.org/)
 
 ## Description
 
-Laborobot is a program that aims to repurpose old, broken 3D printers as laboratory robots by controlling them via the web. Using a Scratch-like interface, it is designed to help researchers focus on the essential content of their experiments or research work, rather than on the cumbersome programming of such a robot. This project is being developed as part of a special learning achievement (BeLL).
+Laborrobot_GoDirect1 is a program that aims to repurpose old, broken 3D printers as laboratory robots by controlling them via the web. Using a Scratch-like interface, it is designed to help researchers focus on the essential content of their experiments or research work, rather than on the cumbersome programming of such a robot. This project is being developed as part of a special learning achievement (BeLL).
 
 ---
 
